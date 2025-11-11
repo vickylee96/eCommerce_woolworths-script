@@ -241,4 +241,5 @@ finally:
     print("\nClosing browser in 5 seconds...")
     time.sleep(5)
     driver.quit()
+
     print("Done!")
